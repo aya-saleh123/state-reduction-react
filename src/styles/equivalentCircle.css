@@ -1,0 +1,36 @@
+.equiv-svg {
+  width: 400px;
+  height: 400px;
+  background: #0f172a;
+  border-radius: 12px;
+}
+
+.equiv-boundary {
+  stroke: #334155;
+  fill: none;
+}
+
+.equiv-link {
+  stroke: #38bdf8;
+  stroke-width: 2;
+  opacity: 0.7;
+}
+
+.equiv-node {
+  transition: 0.2s ease;
+}
+
+.equiv-node.even {
+  fill: #38bdf8;
+}
+
+.equiv-node.odd {
+  fill: #a78bfa;
+}
+
+.equiv-label {
+  fill: white;
+  font-size: 12px;
+  text-anchor: middle;
+  pointer-events: none;
+}

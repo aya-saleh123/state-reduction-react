@@ -1,0 +1,39 @@
+.impTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.impTable th,
+.impTable td {
+  border: 1px solid #334155;
+  padding: 10px;
+  text-align: center;
+}
+
+.impTable thead th {
+  background: #1e293b;
+}
+
+.impTable tbody th {
+  background: #0f172a;
+  color: #38bdf8;
+}
+
+.marked {
+  background: #ef4444;
+  color: white;
+  font-weight: bold;
+}
+
+.equivalent {
+  background: #22c55e;
+  color: white;
+  font-weight: bold;
+}
+
+.dependency {
+  background: #fde68a;
+  color: black;
+  font-weight: bold;
+}
